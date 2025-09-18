@@ -2,19 +2,52 @@
 //
 
 #include <iostream>
+#include <iomanip>
+#include <random>
+
+using namespace std; 
 
 int main()
 {
-    std::cout << "Hello World!\n";
+   // int a = 1000; 
+   // double b = 100000; 
+   // char c = 'r';
+   // bool d = true;
+    // float e = 1.22222; 
+    //string f = "This is a test ";
+    //cout << sizeof(a) << endl; 
+    //cout << sizeof(b) << endl;
+    //cout << sizeof(c) << endl; 
+    //cout << sizeof(d) << endl;
+   // cout << sizeof(e) << endl;
+   // cout << sizeof(f) << endl;
+ 
+
+   // cout << 12 / 6 * 4;
+    //cout << ((12 / 6) * 4);
+
+    
+  //  double x = 1, y;
+
+  //  y = 3 * x / 2 ;
+
+   // cout << y;
+
+  // double x = 1, a = 5; 
+   
+   // a = (3 * x + 2) / (4 * a - 1);
+
+    //cout << a;
+
+   // int count = 0; 
+   // cout << "count = " << count << endl;
+  //  count = count += 1;
+   // cout << "cout = " << count << endl; 
+
+
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
 
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
+
+
+
